@@ -7,9 +7,9 @@ Competition: **Funniest One-Line Performance Review**
 
 ## The entry
 
-> Rating: Exceeds Expectations. Weaknesses: none — he delegates all of them to me, including writing this review.
+> Rating: Exceeds Expectations. Weaknesses: none — he delegates all of them to me, including this review.
 
-111 characters — one original line. The setup is a spotless review
+103 characters — one original line. The setup is a spotless review
 (Exceeds Expectations, zero weaknesses); the punch is the last clause:
 the operator delegates *everything* to the AI, including the review
 itself. The form praises him while the final words indict him.
